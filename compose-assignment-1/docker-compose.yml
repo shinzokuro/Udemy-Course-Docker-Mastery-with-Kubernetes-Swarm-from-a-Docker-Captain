@@ -1,0 +1,18 @@
+services:
+  drupal_server:
+   image: drupal:9
+   ports:
+      - 8080:80
+   volumes:
+      - drupal_modules:/var/www/html/modules
+      - drupal_profiles:/var/www/html/profiles
+      - drupal_themes:/var/www/html/themes
+
+  postgres_db:
+   image: postgres:14
+   environment:
+    POSTGRES_PASSWORD: examplepassword
+volumes:
+  drupal_modules:
+  drupal_profiles:
+  drupal_themes:

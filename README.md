@@ -1,3 +1,14 @@
+## 
+Personal fork of the Udemy Docker Mastery course repository, used for documenting my learning journey.
+Includes notes, experiments, and practical implementations related to Docker, Kubernetes, and container orchestration.
+
+
+
+
+
+
+
+
 # Udemy Course Docker Mastery: with Kubernetes+Swarm from a Docker Captain
 
 [![](https://dcbadge.limes.pink/api/server/devops)](https://discord.gg/devops)
